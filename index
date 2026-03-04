@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Egy Sporting Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Egy Sporting Club</h1>
+    <p> أكاديمية سباحة وكرة قدم والعاب فردية</p>
+</header>
+
+<nav>
+    <a href="#about">عن الأكاديمية</a>
+    <a href="#services">الخدمات</a>
+    <a href="#schedule">المواعيد</a>
+    <a href="#gallery">المعرض</a>
+    <a href="#contact">تسجيل</a>
+</nav>
+
+<section id="about">
+    <h2>عن الأكاديمية</h2>
+    <p>
+        تقدم أكاديمية Egy Sporting Club تدريب احترافي في السباحة وكرة القدم 
+        تحت إشراف مدربين معتمدين وأصحاب خبرة.
+    </p>
+</section>
+
+<section id="services">
+    <h2>الخدمات</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>🏊 تدريب سباحة</h3>
+            <p>تعليم جميع الأعمار من مبتدئين حتى محترفين.</p>
+        </div>
+        <div class="card">
+            <h3>⚽ تدريب كرة قدم</h3>
+            <p>تنمية المهارات البدنية والتكتيكية للأطفال والشباب.</p>
+        </div>
+    </div>
+</section>
+
+<section id="schedule">
+    <h2>مواعيد التدريب</h2>
+    <table>
+        <tr>
+            <th>النشاط</th>
+            <th>الأيام</th>
+            <th>الوقت</th>
+        </tr>
+        <tr>
+            <td>السباحة</td>
+            <td>الأحد - الثلاثاء - الخميس</td>
+            <td>4 مساءً - 6 مساءً</td>
+        </tr>
+        <tr>
+            <td>كرة القدم</td>
+            <td>الاثنين - الأربعاء - الجمعة</td>
+            <td>5 مساءً - 7 مساءً</td>
+        </tr>
+    </table>
+</section>
+
+<section id="gallery">
+    <h2>معرض الصور</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1508609349937-5ec4ae374ebf" alt="Swimming">
+        <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a" alt="Football">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>تسجيل في الأكاديمية</h2>
+    <form id="registerForm">
+        <input type="text" placeholder="الاسم بالكامل" required>
+        <input type="number" placeholder="العمر" required>
+        <input type="text" placeholder="رقم الهاتف" required>
+        <select required>
+            <option value="">اختر النشاط</option>
+            <option>سباحة</option>
+            <option>كرة قدم</option>
+        </select>
+        <button type="submit">تسجيل</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Egy Sporting Club - جميع الحقوق محفوظة</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
